@@ -1,18 +1,20 @@
 # 🖥️ Client–Server Architecture in High-Level Design (HLD)
 
+![Client server img](./resources/client-server.jpg)
+
 ---
 
 ## 📌 What is Client–Server Architecture?
 
 Client–Server architecture is a fundamental design model where:
 
-* **Client** → Sends requests
-* **Server** → Processes requests and returns responses
+- **Client** → Sends requests
+- **Server** → Processes requests and returns responses
 
 ### 🔄 Basic Flow
 
 ```
-Client → Request → Server  
+Client → Request → Server
 Client ← Response ← Server
 ```
 
@@ -22,24 +24,24 @@ Client ← Response ← Server
 
 ### 1. Client
 
-* Frontend (Web / Mobile)
-* Sends HTTP requests
-* Examples: Browser, Mobile Apps
+- Frontend (Web / Mobile)
+- Sends HTTP requests
+- Examples: Browser, Mobile Apps
 
 ---
 
 ### 2. Server
 
-* Backend system
-* Handles business logic
-* Interacts with database, cache, etc.
+- Backend system
+- Handles business logic
+- Interacts with database, cache, etc.
 
 ---
 
 ### 3. Network
 
-* Communication medium (Internet)
-* Protocols: HTTP, HTTPS, TCP/IP
+- Communication medium (Internet)
+- Protocols: HTTP, HTTPS, TCP/IP
 
 ---
 
@@ -51,8 +53,8 @@ Client ← Response ← Server
 Client ↔ Server (DB included)
 ```
 
-* Simple
-* Limited scalability
+- Simple
+- Limited scalability
 
 ---
 
@@ -62,11 +64,11 @@ Client ↔ Server (DB included)
 Client → Application Server → Database
 ```
 
-* Clear separation of concerns:
+- Clear separation of concerns:
 
-  * Presentation Layer (Client)
-  * Business Logic (Server)
-  * Data Layer (DB)
+  - Presentation Layer (Client)
+  - Business Logic (Server)
+  - Data Layer (DB)
 
 ---
 
@@ -76,8 +78,8 @@ Client → Application Server → Database
 Client → Load Balancer → Services → Cache → Database
 ```
 
-* Used in large-scale systems
-* Highly scalable and flexible
+- Used in large-scale systems
+- Highly scalable and flexible
 
 ---
 
@@ -98,8 +100,8 @@ Client → Load Balancer → Services → Cache → Database
 
 #### Stateless (Preferred)
 
-* No client state stored on server
-* Each request is independent
+- No client state stored on server
+- Each request is independent
 
 ✔ Easy scaling
 ✔ Works well with load balancing
@@ -108,7 +110,7 @@ Client → Load Balancer → Services → Cache → Database
 
 #### Stateful
 
-* Server stores session info
+- Server stores session info
 
 ❌ Hard to scale
 👉 Requires sticky sessions
@@ -117,23 +119,23 @@ Client → Load Balancer → Services → Cache → Database
 
 ### 2. Scalability
 
-* Horizontal scaling (add servers)
-* Use Load Balancers for distribution
+- Horizontal scaling (add servers)
+- Use Load Balancers for distribution
 
 ---
 
 ### 3. Fault Tolerance
 
-* If one server fails → others handle traffic
-* Achieved using redundancy and failover
+- If one server fails → others handle traffic
+- Achieved using redundancy and failover
 
 ---
 
 ### 4. Security
 
-* Use HTTPS
-* Authentication (JWT, OAuth)
-* Authorization controls
+- Use HTTPS
+- Authentication (JWT, OAuth)
+- Authorization controls
 
 ---
 
@@ -159,41 +161,41 @@ Database
 
 ### 1. Centralized Control
 
-* Manage logic and data on server
-* Easy updates and maintenance
+- Manage logic and data on server
+- Easy updates and maintenance
 
 ---
 
 ### 2. Scalability
 
-* Add more servers to handle traffic
-* Supports high-load systems
+- Add more servers to handle traffic
+- Supports high-load systems
 
 ---
 
 ### 3. Better Security
 
-* Data stored on server
-* Clients don’t directly access DB
+- Data stored on server
+- Clients don’t directly access DB
 
 ---
 
 ### 4. Maintainability
 
-* Clear separation of concerns
-* Easier debugging and upgrades
+- Clear separation of concerns
+- Easier debugging and upgrades
 
 ---
 
 ### 5. Resource Sharing
 
-* Multiple clients use same server resources
+- Multiple clients use same server resources
 
 ---
 
 ### 6. Supports Distributed Systems
 
-* Easy transition to microservices and cloud
+- Easy transition to microservices and cloud
 
 ---
 
@@ -201,7 +203,7 @@ Database
 
 ### 1. Single Point of Failure
 
-* Server crash → system down
+- Server crash → system down
 
 👉 Solution: Replication + Failover
 
@@ -209,7 +211,7 @@ Database
 
 ### 2. Server Overload
 
-* High traffic → bottleneck
+- High traffic → bottleneck
 
 👉 Solution: Load balancing + Auto scaling
 
@@ -217,13 +219,13 @@ Database
 
 ### 3. Network Dependency
 
-* Requires stable internet
+- Requires stable internet
 
 ---
 
 ### 4. Latency
 
-* Delay due to request-response cycle
+- Delay due to request-response cycle
 
 👉 Solution: Caching, CDN
 
@@ -231,17 +233,17 @@ Database
 
 ### 5. Higher Infrastructure Cost
 
-* Requires servers, monitoring, scaling tools
+- Requires servers, monitoring, scaling tools
 
 ---
 
 ### 6. Complexity at Scale
 
-* Harder with:
+- Harder with:
 
-  * Distributed systems
-  * Data consistency
-  * Microservices
+  - Distributed systems
+  - Data consistency
+  - Microservices
 
 ---
 
@@ -259,12 +261,12 @@ Database
 
 When explaining in interviews:
 
-* Start with **basic flow**
-* Move to **3-tier architecture**
-* Mention **stateless design**
-* Add **load balancing**
-* Discuss **scaling & fault tolerance**
-* Always mention **trade-offs**
+- Start with **basic flow**
+- Move to **3-tier architecture**
+- Mention **stateless design**
+- Add **load balancing**
+- Discuss **scaling & fault tolerance**
+- Always mention **trade-offs**
 
 ---
 
